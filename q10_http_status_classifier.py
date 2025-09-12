@@ -1,0 +1,13 @@
+# TODO:
+# Implement classify_status(code: int) -> str
+# Returns: "Success" (2xx), "Created" (201 only), "Client Error" (4xx), "Server Error" (5xx), else "Other"
+# Print classification for: 200, 201, 400, 401, 403, 404, 500, 502, 503
+
+def classify_status(code: int) -> str:
+    # your code here
+    pass
+
+if __name__ == "__main__":
+    codes = [200, 201, 400, 401, 403, 404, 500, 502, 503]
+    for c in codes:
+        print(c, "->", classify_status(c))
